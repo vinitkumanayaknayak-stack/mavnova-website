@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowUpRight, Linkedin, Mail, Phone } from "lucide-react";
+import { PageShell } from "@/components/PageShell";
+import { Reveal } from "@/components/Reveal";
+import { founder } from "@/lib/site";
+export const metadata={title:"Leadership"};
+export default function Leadership(){return <PageShell><section className="inner-hero"><div className="eyebrow"><span className="eyebrow-dot"/>06 / LEADERSHIP</div><h1>THE PEOPLE<br/><em>BEHIND THE VISION.</em></h1><p>Meet the founder shaping MAVNOVA's direction and its ambition to make innovation more accessible.</p></section><section className="content-section"><Reveal className="founder-profile"><div className="founder-monogram"><span>V</span><small>FOUNDER / MAVNOVA</small></div><div className="founder-copy"><div className="eyebrow">FOUNDING LEADERSHIP</div><h2>{founder.name}</h2><div className="founder-role">{founder.role}</div><p>Building an innovation ecosystem that brings together AI, emerging technology, hands-on learning, students and institutional collaborations. The ambition is to help more people explore new technologies, develop practical capabilities and participate in shaping what comes next.</p><div className="founder-contact-list"><a href={founder.linkedin} target="_blank" rel="noreferrer"><Linkedin/> LinkedIn <ArrowUpRight/></a><a href={`mailto:${founder.email}`}><Mail/> {founder.email}</a><a href={`tel:${founder.phoneLink}`}><Phone/> {founder.phone}</a></div></div></Reveal></section></PageShell>}
